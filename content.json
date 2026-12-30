@@ -1,22 +1,27 @@
 {
-  "nextDrop": "after-the-signal",
+  "nextDrop": "",
   "releases": [
     {
       "slug": "after-the-signal",
       "status": "released",
-      "releaseDate": "2026-10-10",
+      "releaseDate": "2026-10-24",
       "spotify": "https://open.spotify.com/album/3PiN3oUHgDwTlX6A4wfjX8",
       "amazonMusic": "https://music.amazon.com/albums/B0HP71GFQN",
       "tidal": "https://listen.tidal.com/album/572852956",
       "announce": true,
-      "announceDate": "2026-10-10"
+      "announceDate": "2026-10-24",
+      "type": "Album",
+      "count": 9,
+      "appleMusic": "https://music.apple.com/us/album/a-f-t-e-r-t-h-e-s-i-g-n-a-l/6826650648",
+      "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lCkNgCgubCZG3e3rPwTAizI52NGkgMOX4",
+      "iHeartRadio": "https://www.iheart.com/artist/marqcotham-49175161/albums/a-f-t-e-r-t-h-e-s-i-g-n-a-l-442674699/"
     }
   ],
   "announcements": [
     {
-      "type": "coming-soon",
-      "release": "after-the-signal",
-      "text": "The next MarqCØtham drop."
+      "type": "new-release",
+      "date": "2026-10-24",
+      "release": "after-the-signal"
     },
     {
       "type": "new-release",
