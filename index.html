@@ -598,8 +598,6 @@ const SITE = {
     }
   },
   // COUNTDOWN for the next drop (About > Coming soon). target = release date and time in the visitor's local time (confirmed: 2026)
-  countdown: { release: "after-the-signal", label: "Saturday, October 10th", target: "2026-10-10T00:00:00" },
-  nextDrop: "after-the-signal",   // slug of the NEXT DROP shown on Home and Coming Soon (remove the line to hide the section)
   signupUrl: "",   // optional https link to your own email-signup page; adds a "Get notified" button on Coming Soon
   // FOLLOW / CONNECT: public profile links only. Add an account by adding a line to its platform.
   socials: [
@@ -639,7 +637,7 @@ const SITE = {
   //   Optional: id, date "YYYY-MM-DD", title, image "imgKey", text (short), body (longer; blank line = new paragraph), button { label, url }
   //   Newest first. Entries without a date are pinned to the top of the News page and left off the Home strip.
   announcements: [
-    { type: "coming-soon", release: "after-the-signal", text: "The next MarqCØtham drop." },
+    { type: "new-release", date: "2026-10-24", release: "after-the-signal" },
     { type: "new-release", date: "2026-09-27", release: "dont-let-me-go-home" },
     { type: "new-release", date: "2026-09-22", release: "seized" },
     { type: "new-release", date: "2026-09-15", release: "let-it-break" },
@@ -691,9 +689,9 @@ const SITE = {
     {"slug": "seized", "cover": "c_seized", "title": "Seized", "releaseDate": "2026-09-22", "type": "Single", "spotify": "https://open.spotify.com/track/5QMBztkX6b8rC2BGSXFezw", "appleMusic": "https://music.apple.com/us/album/seized/6814513318?i=6814513319", "iHeartRadio": "https://www.iheart.com/artist/marqcotham-49175161/albums/seized-434167147/", "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_ltq1aIOX3554vzAExSWTh9Ry_W1nVkn8U"},
     {"slug": "dont-let-me-go-home", "title": "Don't Let Me Go Home", "releaseDate": "2026-09-27", "type": "Single", "spotify": "https://open.spotify.com/track/0stkHSrfMlBtucINFB4Vwd", "cover": "dlmgh", "appleMusic": "https://music.apple.com/us/album/dont-let-me-go-home/6816584734?i=6816584735", "iHeartRadio": "https://www.iheart.com/artist/marqcotham-49175161/albums/dont-let-me-go-home-435683154/", "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kBdMXdA7skIkhRukqFCtm2fIh2mJ7hHLw"},
     {"slug": "sad-bag", "title": "Sad Bag", "type": "Single", "cover": "sadbag", "appleMusic": "https://music.apple.com/us/album/sad-bag-single/6795791500", "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kmoi253rLj6mOx0P17ArOnuN4ivKP8faw"},
+    {"slug": "after-the-signal", "title": "After the Signal", "releaseDate": "2026-10-24", "type": "Album", "count": 9, "cover": "afterthesignal", "spotify": "https://open.spotify.com/album/3PiN3oUHgDwTlX6A4wfjX8", "appleMusic": "https://music.apple.com/us/album/a-f-t-e-r-t-h-e-s-i-g-n-a-l/6826650648", "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lCkNgCgubCZG3e3rPwTAizI52NGkgMOX4", "iHeartRadio": "https://www.iheart.com/artist/marqcotham-49175161/albums/a-f-t-e-r-t-h-e-s-i-g-n-a-l-442674699/", "tracks": [{"n": 1, "title": "AFTER THE SIGNAL", "spotify": "https://open.spotify.com/track/3sZ78ZdRE76TuYbH13pHjD", "appleMusic": "https://music.apple.com/us/song/after-the-signal/6826650649"}, {"n": 2, "title": "NOTHING LEFT TO PROVE", "spotify": "https://open.spotify.com/track/04JSOzZHfbq8zVyrCpYF0F", "appleMusic": "https://music.apple.com/us/song/nothing-left-to-prove/6826650650"}, {"n": 3, "title": "WHO I WAS", "spotify": "https://open.spotify.com/track/77DB3E76XjHZLXSutwgo9v", "appleMusic": "https://music.apple.com/us/song/who-i-was/6826650651"}, {"n": 4, "title": "OUTSIDE MY HEAD", "spotify": "https://open.spotify.com/track/3lcf2i7VUlwxLY1puvC5LP", "appleMusic": "https://music.apple.com/us/song/outside-my-head/6826650652"}, {"n": 5, "title": "NO MASK", "spotify": "https://open.spotify.com/track/6zSq6AQPzlIdhlgNI1nWrL", "appleMusic": "https://music.apple.com/us/song/no-mask/6826650653"}, {"n": 6, "title": "OFF THE GRID", "spotify": "https://open.spotify.com/track/0m4XiEWG33AcnAWRGThneN", "appleMusic": "https://music.apple.com/us/song/off-the-grid/6826650654"}, {"n": 7, "title": "NO RETURN ADDRESS", "spotify": "https://open.spotify.com/track/0aJoiQasY5CheEz7iNwusT", "appleMusic": "https://music.apple.com/us/song/no-return-address/6826650655"}, {"n": 8, "title": "I'M STILL HERE", "spotify": "https://open.spotify.com/track/3ehEgTcclVpxAtBupyuACX", "appleMusic": "https://music.apple.com/us/song/im-still-here/6826650656"}, {"n": 9, "title": "LET IT BREAK", "spotify": "https://open.spotify.com/track/0ZYCT6AN7JWXA6WxIUE8VC", "appleMusic": "https://music.apple.com/us/song/let-it-break/6826650657"}]},
     // COMING SOON (no dates yet; add "releaseDate": "YYYY-MM-DD" when one is announced)
     {"slug": "partys-over-deluxe", "title": "Party’s Over (Deluxe)", "type": "Album", "cover": "partysoverdeluxe", "status": "upcoming"},
-    {"slug": "after-the-signal", "title": "After the Signal", "type": "Album", "cover": "afterthesignal", "status": "upcoming"},
     {"slug": "party-without-you", "title": "Party Without You", "type": "Album", "cover": "partywithoutyou", "status": "upcoming"},
     {"slug": "party-ended", "title": "Party Ended", "type": "Album", "cover": "partyended", "status": "upcoming"},
     {"slug": "heavier-now", "title": "Heavier Now", "cover": "heavier", "status": "upcoming"},
@@ -823,7 +821,7 @@ const two = n => String(Math.max(0, n)).padStart(2, "0");
 const cdHtml = r => CD.release === r.slug ? `<div class="cd" id="cd" role="group" aria-label="Countdown to ${esc(r.title)}${CD.label ? ", " + esc(CD.label) : ""}">${cdTarget ? `<p class="cd-line" aria-hidden="true"><b id="cd-w">00</b> weeks remaining</p><p class="cd-line" aria-hidden="true"><b id="cd-d">00</b> days remaining</p><p class="cd-time" id="cd-t" aria-hidden="true">00:00:00</p><p class="cd-out" id="cd-out" hidden>Out now</p><p class="sr" id="cd-sr" aria-live="polite"></p>` : ""}${CD.label ? `<p class="cd-date">${esc(CD.label)}</p>` : ""}</div>` : "";
 const nextHtml = (r, countdown) => `<img class="cover rv" src="${SITE.img[r.cover] || ""}" alt="Cover art for ${esc(r.title)}"><div class="rv"><p class="eyebrow">Next drop</p><h3>${esc(r.title)}</h3>${countdown ? cdHtml(r) : `<p class="by">MarqCØtham${r.type ? " · " + esc(r.type) : ""}${r.releaseDate ? " · " + esc(fmtDate(r.releaseDate)) : ""}</p>`}<div class="btns"><a class="btn solid" href="#/music/${r.slug}">View</a><a class="btn" href="#/contact">Get notified</a></div></div>`;
 if (nextR) { $("#nd-home").innerHTML = nextHtml(nextR); $("#next-drop").hidden = false; $("#nd-soon").innerHTML = nextHtml(nextR, true); }
-else { $("#next-drop").remove(); $("#nd-soon").remove(); }
+else { [$("#next-drop"), $("#nd-soon")].forEach(el => { if (el) el.remove(); }); }
 let cdMin = -1;
 function cdTick() {
   const el = document.getElementById("cd-t"); if (!el || !cdTarget) return;
