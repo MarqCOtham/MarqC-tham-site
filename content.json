@@ -3,18 +3,74 @@
   "releases": [
     {
       "slug": "after-the-signal",
-      "status": "released",
+      "title": "After the Signal",
       "releaseDate": "2026-10-24",
-      "spotify": "https://open.spotify.com/album/3PiN3oUHgDwTlX6A4wfjX8",
-      "amazonMusic": "https://music.amazon.com/albums/B0HP71GFQN",
-      "tidal": "https://listen.tidal.com/album/572852956",
-      "announce": true,
-      "announceDate": "2026-10-24",
       "type": "Album",
       "count": 9,
+      "cover": "afterthesignal",
+      "spotify": "https://open.spotify.com/album/3PiN3oUHgDwTlX6A4wfjX8",
       "appleMusic": "https://music.apple.com/us/album/a-f-t-e-r-t-h-e-s-i-g-n-a-l/6826650648",
       "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lCkNgCgubCZG3e3rPwTAizI52NGkgMOX4",
-      "iHeartRadio": "https://www.iheart.com/artist/marqcotham-49175161/albums/a-f-t-e-r-t-h-e-s-i-g-n-a-l-442674699/"
+      "iHeartRadio": "https://www.iheart.com/artist/marqcotham-49175161/albums/a-f-t-e-r-t-h-e-s-i-g-n-a-l-442674699/",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "AFTER THE SIGNAL",
+          "spotify": "https://open.spotify.com/track/3sZ78ZdRE76TuYbH13pHjD",
+          "appleMusic": "https://music.apple.com/us/song/after-the-signal/6826650649"
+        },
+        {
+          "n": 2,
+          "title": "NOTHING LEFT TO PROVE",
+          "spotify": "https://open.spotify.com/track/04JSOzZHfbq8zVyrCpYF0F",
+          "appleMusic": "https://music.apple.com/us/song/nothing-left-to-prove/6826650650"
+        },
+        {
+          "n": 3,
+          "title": "WHO I WAS",
+          "spotify": "https://open.spotify.com/track/77DB3E76XjHZLXSutwgo9v",
+          "appleMusic": "https://music.apple.com/us/song/who-i-was/6826650651"
+        },
+        {
+          "n": 4,
+          "title": "OUTSIDE MY HEAD",
+          "spotify": "https://open.spotify.com/track/3lcf2i7VUlwxLY1puvC5LP",
+          "appleMusic": "https://music.apple.com/us/song/outside-my-head/6826650652"
+        },
+        {
+          "n": 5,
+          "title": "NO MASK",
+          "spotify": "https://open.spotify.com/track/6zSq6AQPzlIdhlgNI1nWrL",
+          "appleMusic": "https://music.apple.com/us/song/no-mask/6826650653"
+        },
+        {
+          "n": 6,
+          "title": "OFF THE GRID",
+          "spotify": "https://open.spotify.com/track/0m4XiEWG33AcnAWRGThneN",
+          "appleMusic": "https://music.apple.com/us/song/off-the-grid/6826650654"
+        },
+        {
+          "n": 7,
+          "title": "NO RETURN ADDRESS",
+          "spotify": "https://open.spotify.com/track/0aJoiQasY5CheEz7iNwusT",
+          "appleMusic": "https://music.apple.com/us/song/no-return-address/6826650655"
+        },
+        {
+          "n": 8,
+          "title": "I'M STILL HERE",
+          "spotify": "https://open.spotify.com/track/3ehEgTcclVpxAtBupyuACX",
+          "appleMusic": "https://music.apple.com/us/song/im-still-here/6826650656"
+        },
+        {
+          "n": 9,
+          "title": "LET IT BREAK",
+          "spotify": "https://open.spotify.com/track/0ZYCT6AN7JWXA6WxIUE8VC",
+          "appleMusic": "https://music.apple.com/us/song/let-it-break/6826650657"
+        }
+      ],
+      "status": "released",
+      "announce": true,
+      "announceDate": "2026-10-24"
     }
   ],
   "announcements": [
