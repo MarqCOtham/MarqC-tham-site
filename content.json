@@ -70,7 +70,12 @@
       ],
       "status": "released",
       "announce": true,
-      "announceDate": "2026-10-24"
+      "announceDate": "2026-10-24",
+      "featured": true
+    },
+    {
+      "slug": "let-the-evidence-talk-remix",
+      "featured": false
     }
   ],
   "announcements": [
