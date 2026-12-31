@@ -90,7 +90,10 @@ for (const album of spotifyData.albums?.items || []) {
   // Spotify is the source of truth for these three fields.
   if (album.name) next.title = album.name;
   if (album.release_date) next.releaseDate = album.release_date;
-  if (album.album_type) next.type = album.album_type;
+  if (album.album_type) {
+    const t = String(album.album_type);
+    next.type = t.charAt(0).toUpperCase() + t.slice(1);
+  }
   if (album.total_tracks) next.count = album.total_tracks;
   if (spotifyUrl) next.spotify = spotifyUrl;
   if (appleMusicUrl) next.appleMusic = appleMusicUrl;
