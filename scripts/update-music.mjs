@@ -6,7 +6,8 @@ const clientSecret = process.env.SPOTIFY_CLIENT_SECRET;
 const artistQuery = process.env.ARTIST_QUERY || "MarqCÃ˜tham";
 
 if (!clientId || !clientSecret) {
-  throw new Error("Missing SPOTIFY_CLIENT_ID or SPOTIFY_CLIENT_SECRET");
+  console.error("SKIP: Missing SPOTIFY_CLIENT_ID or SPOTIFY_CLIENT_SECRET repository secrets — content.json was not changed.");
+  process.exit(0);
 }
 
 const tokenRes = await fetch("https://accounts.spotify.com/api/token", {
@@ -18,7 +19,11 @@ const tokenRes = await fetch("https://accounts.spotify.com/api/token", {
   },
   body: "grant_type=client_credentials",
 });
-if (!tokenRes.ok) throw new Error(`Spotify auth failed: ${tokenRes.status}`);
+if (!tokenRes.ok) {
+  const body = await tokenRes.text().catch(() => "");
+  console.error(`SKIP: Spotify auth failed (${tokenRes.status}) ${body.slice(0, 200)} — check the SPOTIFY_CLIENT_ID / SPOTIFY_CLIENT_SECRET repository secrets. content.json was not changed.`);
+  process.exit(0);
+}
 const { access_token: token } = await tokenRes.json();
 
 const searchUrl = new URL("https://api.spotify.com/v1/search");
@@ -29,7 +34,10 @@ searchUrl.searchParams.set("limit", "50");
 const spotifyRes = await fetch(searchUrl, {
   headers: { Authorization: `Bearer ${token}` },
 });
-if (!spotifyRes.ok) throw new Error(`Spotify search failed: ${spotifyRes.status}`);
+if (!spotifyRes.ok) {
+  console.error(`SKIP: Spotify search failed (${spotifyRes.status}). content.json was not changed.`);
+  process.exit(0);
+}
 const spotifyData = await spotifyRes.json();
 
 const itunesUrl = new URL("https://itunes.apple.com/search");
